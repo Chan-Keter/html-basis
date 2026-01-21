@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration Form</title>
+    <link rel="stylesheet" href="static/css/forms.css">
+    <style>
+        h2{
+            color: cadetblue;
+            text-align: center;
+        }
+        form{
+            width:500px
+        }
+    </style>
+</head>
+<body>
+    <h2>STUDENT REGISTRATION FORM</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="fullname">Fullname</label>
+        <input type="text" id="fullname" required><br><br>
+        <label for="Email">Email Address</label>
+        <input type="email" id="email"><br><br>
+        <label for="Phone">Phone Number</label>
+        <input type="tel" id="phone"><br><br>
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob"><br><br>
+        <label>Gender:</label><br><br>
+        <label>Male</label>
+        <input type="radio" id="male" name="Gender"><br>
+        <label>Female</label>
+        <input type="radio" id=female name="Gender"><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Academic Information</legend>
+        <label for="course"></label>
+        <select id="course">
+            <option value="fullstack">FullStack Software Development</option>
+            <option value="cyber">Cyber Security</option>
+            <option value="Data Science">Data Science</option>
+            <option value="Artificial Intelligence">Artificial Intelligence</option>
+        </select><br><br>
+        <label for="File">Upload File</label>
+        <input type="file" id="file" accept=".pdf,.docs,image/*"><br><br>
+        <label for="">Accept Terms and Conditions</label>
+        <input type="checkbox"><br><br>
+        </fieldset>
+        <input type="submit" value="Register">
+
+    </form>
+</body>
+
+</html>

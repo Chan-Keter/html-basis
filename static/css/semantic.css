@@ -1,0 +1,52 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+}
+header{
+    background-color: darkgrey;
+    text-align: center;
+    padding: 10px 0;
+}
+nav ul{
+    list-style-type: none
+}
+nav ul li{
+    display:inline;
+    margin:15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+    color: rgb(170, 53, 145);
+    background-color: whitesmoke;
+}
+main{
+    width: 80%;
+    margin: 10px auto;
+}
+section{
+    border: 1px solid gray;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 2px black;
+}
+h2{
+    color: darkslategrey;
+}
+.safari{
+    border: 1px solid teal;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 2px 2px;
+}
+footer{
+    background-color: darkgray;
+    text-align: center;
+    padding: 10px;
+    color:black;
+}

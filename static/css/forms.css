@@ -1,0 +1,37 @@
+body{
+    background-color:darkgrey;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+h2{
+    color: rgb(0, 10, 10);
+    text-align: center;
+}
+#myform{
+    background-color:gray;
+    width: 300px;
+    border: 1px solid whitesmoke;
+    margin: 10px auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+input,textarea{
+    width: 100%;
+    border: 1px solid cadetblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+label{
+    font-weight: bold;
+    display: block;
+}
+#mybutton{
+    background-color: bisque;
+    width:100%;
+    border: none;
+    color: black;
+    padding: 5px;
+    cursor: pointer;
+}
+#mybutton:hover{
+    background-color:indianred;
+}
