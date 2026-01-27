@@ -1,0 +1,40 @@
+body{
+    background-color: cadetblue;
+}
+#para{
+    animation-name: myanimation;
+    animation-duration: 5s;
+    animation-iteration-count: 5;
+}
+@keyframes myanimation {
+    0%{color: darkmagenta;}
+    25%{color: darkorchid;}
+    50%{color: darkslateblue;}
+    100%{color: plum;}
+}
+#firefox{
+    animation: move 3s 5;
+}
+@keyframes move{
+    from{transform: translateX(0);
+        color: crimson;
+    
+    }
+}
+to{
+    transform: translateX(800px);
+    color: dodgerblue;
+}
+#mydiv{
+    background-color: cornflowerblue;
+    height: 200px;
+    width: 200px;
+    animation: rotate 5s 5;
+}
+@keyframes rotate{
+    0%{transform: rotate(0deg);
+    background-color: darkcyan;}
+    50%{transform: rotate(180deg);
+    background-color: darkolivegreen;}
+    100%{transform: rotate(360deg);}
+}
